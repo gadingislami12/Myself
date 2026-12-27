@@ -4,7 +4,22 @@ import { Briefcase } from 'lucide-react';
 
 const experiences = [
   {
-    id: 1, // ID disesuaikan agar unik (urut dari yang terbaru)
+    id: 1,
+    role: "IT Staff (System Administrator)",
+    company: "PT Empore Hezer Tama",
+    period: "Agustus 2026 – Sekarang (kontrak berakhir Februari 2027)",
+    description: [
+      "Meng-upgrade server production dari CentOS 7.9 ke AlmaLinux 8.10 setelah uji coba di staging, serta menyusun SOP dan presentasi untuk Direksi.",
+      "Membangun Domain Controller Samba AD di lab virtual (join domain, folder share per grup, backup, review hak akses) dan sedang mengimplementasikannya di kantor.",
+      "Mengelola web server (WHM, 5 akun cPanel) serta email (Alimail, Thunderbird, Outlook).",
+      "Menangani troubleshooting hardware, software, Wi-Fi, OS, dan printer, termasuk remote support (Zoho Assist, AnyDesk).",
+      "Membandingkan tiga penyedia internet untuk 20–25 pengguna dan mempresentasikan hasilnya.",
+      "Membantu pengujian saat ada pembaruan sistem atau aplikasi."
+    ],
+    skills: ["AlmaLinux", "CentOS", "Samba AD", "WHM", "cPanel", "IT Support", "Zoho Assist", "AnyDesk"]
+  },
+  {
+    id: 2,
     role: "Admin IT",
     company: "PT Perkasa Tehnik",
     period: "Mar 2026 - Apr 2026",
@@ -17,7 +32,7 @@ const experiences = [
     skills: ["Data Management", "AI Dataset", "DingTalk", "Data Validation", "Web Platforms"]
   },
   {
-    id: 2,
+    id: 3,
     role: "IT Support",
     company: "Universitas Pamulang",
     period: "Jul 2024 - Dec 2024",
@@ -33,7 +48,7 @@ const experiences = [
     skills: ["Hardware", "Networking", "Troubleshooting", "Technical Support", "OS Installation"]
   },
   {
-    id: 3,
+    id: 4,
     role: "Full Stack Developer",
     company: "MTs Al-Hamidiyah",
     period: "Sep 2023 - Feb 2024",
