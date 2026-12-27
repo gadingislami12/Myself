@@ -44,7 +44,7 @@ const Hero = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-3xl md:text-5xl font-bold text-slate-400 mb-6"
             >
-              Informatics Engineering / Full Stack Developer & IT Support.
+              IT Support & System Administrator
             </motion.h2>
 
             <motion.p
