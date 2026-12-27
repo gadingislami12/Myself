@@ -53,7 +53,7 @@ const Hero = () => {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="text-lg text-slate-400 mb-8 max-w-2xl leading-relaxed"
             >
-              Lulusan Teknik Informatika dengan fokus karier sebagai Full Stack Developer. Berpengalaman dalam siklus pengembangan aplikasi web e-commerce, mencakup integrasi kecerdasan buatan pada Chatbot AI E-commerce dan replikasi fitur belanja dinamis pada proyek Dummy TikTok Shop. Mengombinasikan logika programming yang kuat dan desain antarmuka yang responsif untuk membangun platform digital yang siap pakai.
+              Lulusan S1 Teknik Informatika Universitas Pamulang yang berfokus pada IT Support dan administrasi sistem. Berpengalaman menangani kendala komputer, Wi-Fi, printer, dan email, serta mengelola web server melalui WHM/cPanel. Berhasil meng-upgrade server production dari CentOS 7.9 ke AlmaLinux 8.10 dan sedang menerapkan Domain Controller Samba AD setelah mengujinya di lab virtual.
             </motion.p>
 
             <motion.div
